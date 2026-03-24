@@ -1,0 +1,3 @@
+[workspace]
+members = ["sdk", "auth-module", "auth-cli"]
+resolver = "2"
